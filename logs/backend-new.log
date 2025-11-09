@@ -1,0 +1,17 @@
+nohup: ignoring input
+
+> taskmuse-backend@1.0.0 start
+> node server.js
+
+
+🚀 ===================================
+✅ Server running on port 3001
+🌐 API: http://localhost:3001/api
+🔌 Socket.IO ready for connections
+===================================
+
+📝 Demo Users:
+  Email: priya@taskmuse.com | Password: password123
+  Email: rahul@taskmuse.com | Password: password123
+  Email: demo@taskmuse.com  | Password: password123
+
